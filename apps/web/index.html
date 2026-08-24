@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tabular Analytics Copilot</title><link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main>
+      <header><p class="eyebrow">SAFE NATURAL-LANGUAGE ANALYTICS</p><h1>Tabular Analytics Copilot</h1><p>上传 CSV 或 XLSX，用自然语言提问；每个答案都附带计划、只读 SQL 与原始结果。</p></header>
+      <section class="panel"><div class="upload-row"><label class="file">上传数据文件<input id="file" type="file" accept=".csv,.xlsx" /></label><span id="dataset-name">正在加载内置演示数据…</span></div><div id="profile"></div></section>
+      <section class="panel question"><label>分析问题<textarea id="question">按月查看 revenue 的趋势</textarea></label><div class="examples"><button data-question="按月查看 revenue 的趋势">收入趋势</button><button data-question="哪个 channel 的 revenue 最高？">渠道排名</button><button data-question="revenue 的平均值是多少？">平均收入</button></div><button id="ask">生成可审计分析</button></section>
+      <section id="status"></section><section id="result"></section>
+      <footer>演示版数据仅保存在进程内存中，服务重启后清除；不要上传生产敏感数据。</footer>
+    </main><script src="/static/app.js"></script>
+  </body>
+</html>
